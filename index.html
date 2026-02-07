@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* 导航栏 */
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 999;
+        }
+        .nav h2 {
+            font-size: 1.5rem;
+        }
+        .nav ul {
+            display: flex;
+            list-style: none;
+        }
+        .nav li {
+            margin-left: 2rem;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav a:hover {
+            color: #3498db;
+        }
+        /* 通用容器 & 板块样式 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 8rem 5% 3rem;
+        }
+        .section {
+            background: white;
+            border-radius: 8px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .section h3 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+        }
+        /* 个人介绍 */
+        .intro {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 2rem;
+        }
+        .intro-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #eaeaea;
+        }
+        .intro-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .intro-text h4 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .intro-text p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #666;
+        }
+        /* 技能板块 */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .skill-item {
+            background: #f8f9fa;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid #eee;
+        }
+        /* 项目板块 */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+        .project-item {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .project-item:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .project-text {
+            padding: 1.5rem;
+        }
+        .project-text h5 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+        }
+        .project-text p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        .project-text a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        /* 联系板块 */
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            align-items: center;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+        .contact-item i {
+            font-size: 1.5rem;
+            color: #3498db;
+        }
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            background: #2c3e50;
+            color: white;
+            margin-top: 2rem;
+        }
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .nav ul {
+                display: none;
+            }
+            .intro {
+                justify-content: center;
+                text-align: center;
+            }
+            .contact {
+                justify-content: center;
+            }
+            .section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+    <!-- 图标库 -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="nav">
+        <h2>我的个人主页</h2>
+        <ul>
+            <li><a href="#intro">关于我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#projects">项目</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- 个人介绍 -->
+        <section class="section intro" id="intro">...
